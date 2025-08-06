@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/static/css/main.83261289.css",
+    "main.js": "/static/js/main.a0d96468.js",
+    "static/media/main-bcg.jpeg": "/static/media/main-bcg.e35e466e9a71cd5a8605.jpeg",
+    "static/media/product-2.jpeg": "/static/media/product-2.75997759f5291ffa293b.jpeg",
+    "static/media/about-bcg.jpeg": "/static/media/about-bcg.3e4664c6c29b0ae018e9.jpeg",
+    "static/media/product-3.jpeg": "/static/media/product-3.ae455dd1b08b96cee835.jpeg",
+    "static/media/product-1.jpeg": "/static/media/product-1.f4b781b99b76915244c2.jpeg",
+    "index.html": "/index.html",
+    "main.83261289.css.map": "/static/css/main.83261289.css.map",
+    "main.a0d96468.js.map": "/static/js/main.a0d96468.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.83261289.css",
+    "static/js/main.a0d96468.js"
+  ]
+}
